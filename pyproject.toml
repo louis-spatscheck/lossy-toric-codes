@@ -19,3 +19,5 @@ where = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
+markers = ["slow: exact enumerations taking minutes (run with: pytest -m slow)"]
+addopts = "-m 'not slow'"

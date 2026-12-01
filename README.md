@@ -132,6 +132,15 @@ confinement transition, $p_c \simeq 0.033$ at $p = q$, $e = 0$ [15].
 vectorised like `rbim.py`); erasure is fresh every round (a lost qubit is replaced); `scripts/rpgm_*`.
 
 **Validated so far.**
+* **The mapping itself, exactly** (`scripts/validate_rpgm_exact.py`, `tests/test_decoding_partition_function.py`).
+  On periodic spacetime boxes 2×2×2, 3×2×2 and 2×2×3, the optimal decoder's posterior over the
+  8 cycle classes, from brute force over error histories (`ml_bruteforce.py`, no gauge-model
+  code), equals the normalised twisted partition functions $Z(J[E_0+\ell_k])$ built through the
+  production code path (`rpgm.coupling_field`, `rpgm.plaquettes`) to $\sim 10^{-11}$, for
+  $q \ne p$ and erasure rates up to 0.5. Every plaquette pattern has the same multiplicity
+  (gauge orbit × 3 holonomies), so the degeneracy cancels. Negative controls (p and q swapped
+  between planes, missing factor 1/2 in $\beta_N$, readout rate ignored, erased plaquettes kept
+  at ±1) all disagree by 0.04–0.27.
 * Exact enumeration on the $2^3$ box (gauge-fixed on a maximal tree: $2^{17}$ configurations), with
   frustration, erasure and different space/time couplings: Monte Carlo = exact.
 * Nishimori energy identity on timelike and spacelike plaquettes, separately: over 36 checks the
@@ -183,12 +192,16 @@ src/lossytoric/
   fss.py        finite-size-scaling fit, bootstrap errors, pairwise crossings
   rbim.py       random-bond Ising model on the Nishimori line: heat bath + parallel tempering, jackknife
   rpgm.py       random-plaquette Z2 gauge model (faulty measurements): link heat bath + PT, Polyakov loops
+  ml_bruteforce.py  exact ML decoding on tiny spacetime boxes (independent of rpgm.py)
+  validation.py     exact gauge-model partition functions, comparison with ml_bruteforce
 scripts/        sweep.py, analyze.py                      (Phase 1: MWPM)
                 rbim_sweep.py, rbim_eqcheck.py, rbim_analyze.py   (Phase 2a: stat-mech MC)
                 rpgm_sweep.py, rpgm_eqcheck.py, rpgm_analyze.py, rpgm_clean_check.py   (Phase 2b)
+                validate_rpgm_exact.py   (exact decoding <-> gauge-model check)
 tests/          lattice algebra, decoder sanity, erasure use, FSS fit on synthetic data,
                 RBIM vs exact enumeration, Nishimori identity, planted vs random start,
-                gauge model: gauge invariance, exact enumeration (gauge-fixed), Nishimori identity
+                gauge model: gauge invariance, exact enumeration (gauge-fixed), Nishimori identity,
+                decoding posteriors = twisted partition functions (slow cases: pytest -m slow)
 notebooks/      gauge_covariant_decoding.ipynb: interactive introduction to gauge-covariant neural decoding
 wip/            zd/ (qudit erasure), lcnn/ (gauge-covariant neural decoder, needs jax + optax)
 data/ results/ figures/

@@ -1,0 +1,76 @@
+Lx,Ly,T,convention,p,q,e,max_abs_posterior_diff
+2,2,2,production convention,0.12,0.12,0.0,7.857e-13
+2,2,2,production convention,0.15,0.05,0.0,9.967e-13
+2,2,2,production convention,0.06,0.2,0.0,1.244e-12
+2,2,2,production convention,0.12,0.08,0.3,1.642e-13
+2,2,2,production convention,0.1,0.1,0.5,1.735e-13
+2,2,2,CONTROL: p and q swapped between planes,0.12,0.12,0.0,7.857e-13
+2,2,2,CONTROL: p and q swapped between planes,0.15,0.05,0.0,6.900e-02
+2,2,2,CONTROL: p and q swapped between planes,0.06,0.2,0.0,4.227e-01
+2,2,2,CONTROL: p and q swapped between planes,0.12,0.08,0.3,4.961e-02
+2,2,2,CONTROL: p and q swapped between planes,0.1,0.1,0.5,1.735e-13
+2,2,2,"CONTROL: beta = ln((1-p)/p), no 1/2",0.12,0.12,0.0,2.103e-01
+2,2,2,"CONTROL: beta = ln((1-p)/p), no 1/2",0.15,0.05,0.0,8.541e-02
+2,2,2,"CONTROL: beta = ln((1-p)/p), no 1/2",0.06,0.2,0.0,1.301e-01
+2,2,2,"CONTROL: beta = ln((1-p)/p), no 1/2",0.12,0.08,0.3,2.230e-01
+2,2,2,"CONTROL: beta = ln((1-p)/p), no 1/2",0.1,0.1,0.5,1.594e-01
+2,2,2,CONTROL: readout rate ignored,0.12,0.12,0.0,7.857e-13
+2,2,2,CONTROL: readout rate ignored,0.15,0.05,0.0,7.811e-02
+2,2,2,CONTROL: readout rate ignored,0.06,0.2,0.0,1.172e-01
+2,2,2,CONTROL: readout rate ignored,0.12,0.08,0.3,2.885e-03
+2,2,2,CONTROL: readout rate ignored,0.1,0.1,0.5,1.735e-13
+2,2,2,CONTROL: erased plaquettes kept at +-1,0.12,0.12,0.0,7.857e-13
+2,2,2,CONTROL: erased plaquettes kept at +-1,0.15,0.05,0.0,9.967e-13
+2,2,2,CONTROL: erased plaquettes kept at +-1,0.06,0.2,0.0,1.244e-12
+2,2,2,CONTROL: erased plaquettes kept at +-1,0.12,0.08,0.3,1.923e-01
+2,2,2,CONTROL: erased plaquettes kept at +-1,0.1,0.1,0.5,1.057e-01
+3,2,2,production convention,0.12,0.12,0.0,5.005e-12
+3,2,2,production convention,0.15,0.05,0.0,4.385e-12
+3,2,2,production convention,0.06,0.2,0.0,3.631e-12
+3,2,2,production convention,0.12,0.08,0.3,5.390e-12
+3,2,2,production convention,0.1,0.1,0.5,1.025e-12
+3,2,2,CONTROL: p and q swapped between planes,0.12,0.12,0.0,5.005e-12
+3,2,2,CONTROL: p and q swapped between planes,0.15,0.05,0.0,3.702e-01
+3,2,2,CONTROL: p and q swapped between planes,0.06,0.2,0.0,3.416e-01
+3,2,2,CONTROL: p and q swapped between planes,0.12,0.08,0.3,7.349e-02
+3,2,2,CONTROL: p and q swapped between planes,0.1,0.1,0.5,1.025e-12
+3,2,2,"CONTROL: beta = ln((1-p)/p), no 1/2",0.12,0.12,0.0,2.677e-01
+3,2,2,"CONTROL: beta = ln((1-p)/p), no 1/2",0.15,0.05,0.0,1.767e-01
+3,2,2,"CONTROL: beta = ln((1-p)/p), no 1/2",0.06,0.2,0.0,1.028e-01
+3,2,2,"CONTROL: beta = ln((1-p)/p), no 1/2",0.12,0.08,0.3,1.829e-01
+3,2,2,"CONTROL: beta = ln((1-p)/p), no 1/2",0.1,0.1,0.5,1.195e-01
+3,2,2,CONTROL: readout rate ignored,0.12,0.12,0.0,5.005e-12
+3,2,2,CONTROL: readout rate ignored,0.15,0.05,0.0,1.573e-01
+3,2,2,CONTROL: readout rate ignored,0.06,0.2,0.0,4.541e-02
+3,2,2,CONTROL: readout rate ignored,0.12,0.08,0.3,4.583e-02
+3,2,2,CONTROL: readout rate ignored,0.1,0.1,0.5,1.025e-12
+3,2,2,CONTROL: erased plaquettes kept at +-1,0.12,0.12,0.0,5.005e-12
+3,2,2,CONTROL: erased plaquettes kept at +-1,0.15,0.05,0.0,4.385e-12
+3,2,2,CONTROL: erased plaquettes kept at +-1,0.06,0.2,0.0,3.631e-12
+3,2,2,CONTROL: erased plaquettes kept at +-1,0.12,0.08,0.3,9.745e-02
+3,2,2,CONTROL: erased plaquettes kept at +-1,0.1,0.1,0.5,1.518e-01
+2,2,3,production convention,0.12,0.12,0.0,1.586e-11
+2,2,3,production convention,0.15,0.05,0.0,2.321e-12
+2,2,3,production convention,0.06,0.2,0.0,9.898e-12
+2,2,3,production convention,0.12,0.08,0.3,1.113e-11
+2,2,3,production convention,0.1,0.1,0.5,5.072e-13
+2,2,3,CONTROL: p and q swapped between planes,0.12,0.12,0.0,1.586e-11
+2,2,3,CONTROL: p and q swapped between planes,0.15,0.05,0.0,8.890e-02
+2,2,3,CONTROL: p and q swapped between planes,0.06,0.2,0.0,1.765e-01
+2,2,3,CONTROL: p and q swapped between planes,0.12,0.08,0.3,1.110e-01
+2,2,3,CONTROL: p and q swapped between planes,0.1,0.1,0.5,5.072e-13
+2,2,3,"CONTROL: beta = ln((1-p)/p), no 1/2",0.12,0.12,0.0,2.191e-01
+2,2,3,"CONTROL: beta = ln((1-p)/p), no 1/2",0.15,0.05,0.0,9.831e-02
+2,2,3,"CONTROL: beta = ln((1-p)/p), no 1/2",0.06,0.2,0.0,1.560e-01
+2,2,3,"CONTROL: beta = ln((1-p)/p), no 1/2",0.12,0.08,0.3,4.376e-01
+2,2,3,"CONTROL: beta = ln((1-p)/p), no 1/2",0.1,0.1,0.5,1.708e-02
+2,2,3,CONTROL: readout rate ignored,0.12,0.12,0.0,1.586e-11
+2,2,3,CONTROL: readout rate ignored,0.15,0.05,0.0,3.914e-02
+2,2,3,CONTROL: readout rate ignored,0.06,0.2,0.0,6.535e-02
+2,2,3,CONTROL: readout rate ignored,0.12,0.08,0.3,2.954e-02
+2,2,3,CONTROL: readout rate ignored,0.1,0.1,0.5,5.072e-13
+2,2,3,CONTROL: erased plaquettes kept at +-1,0.12,0.12,0.0,1.586e-11
+2,2,3,CONTROL: erased plaquettes kept at +-1,0.15,0.05,0.0,2.321e-12
+2,2,3,CONTROL: erased plaquettes kept at +-1,0.06,0.2,0.0,9.898e-12
+2,2,3,CONTROL: erased plaquettes kept at +-1,0.12,0.08,0.3,1.888e-01
+2,2,3,CONTROL: erased plaquettes kept at +-1,0.1,0.1,0.5,1.283e-01

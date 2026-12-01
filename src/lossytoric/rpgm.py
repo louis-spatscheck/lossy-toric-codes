@@ -96,6 +96,14 @@ def sample_couplings(L: int, p: float, q: float, e: float, R: int, rng: np.rando
     return J
 
 
+def coupling_field(J: np.ndarray, beta_p: float, beta_q: float, dtype=np.float32) -> np.ndarray:
+    """K_P = beta_P J_P with beta_q on the spacelike plane (readout errors) and beta_p on the two
+    timelike planes (qubit flips; erased plaquettes have J = 0). Same shape as J (..., 3, L, L, L).
+    This is the single place where the plane <-> noise-type convention enters the Monte Carlo."""
+    bplane = np.array([beta_q, beta_p, beta_p], dtype=dtype)
+    return bplane[:, None, None, None] * J.astype(dtype)
+
+
 # ---------- gauge field ----------
 
 def plaquette(U: np.ndarray, plane: int) -> np.ndarray:
@@ -219,10 +227,9 @@ def simulate(L: int, p: float, R: int, n_therm: int, n_meas: int, q: float | Non
         bp = bq = float(beta)
     else:
         bp, bq = map(float, beta)
-    bplane = np.array([bq, bp, bp], dtype=np.float32)        # plane 0 spacelike, 1-2 timelike
     f = coupling_ladder(n_temps, min(1.0, beta_min / bp)).astype(np.float32)
     T = len(f)
-    Kbase = bplane[:, None, None, None] * J.astype(np.float32)          # (R, 3, L, L, L)
+    Kbase = coupling_field(J, bp, bq)                                    # (R, 3, L, L, L)
     K = f[None, :, None, None, None, None] * Kbase[:, None]             # (R, T, 3, L, L, L)
 
     if start == "planted":
